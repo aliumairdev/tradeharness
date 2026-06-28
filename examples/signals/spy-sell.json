@@ -1,0 +1,11 @@
+{
+  "source_id": "example-spy",
+  "source_type": "json_file",
+  "symbol": "SPY",
+  "timeframe": "1D",
+  "signal_type": "risk_off",
+  "side": "sell",
+  "observed_at": "2026-06-28T11:00:00+00:00",
+  "price": "540.25"
+}
+

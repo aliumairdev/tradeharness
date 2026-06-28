@@ -1,0 +1,6 @@
+skill_id: daily_market_brief
+allowed_tools: []
+forbidden_tools:
+  - orders.stage_order
+  - journal.create_trade_note
+

@@ -1,0 +1,11 @@
+{
+  "source_id": "example-btc",
+  "source_type": "json_file",
+  "symbol": "BTCUSD",
+  "timeframe": "1H",
+  "signal_type": "breakout",
+  "side": "buy",
+  "observed_at": "2026-06-28T10:00:00+00:00",
+  "price": "65000"
+}
+

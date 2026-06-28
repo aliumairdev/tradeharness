@@ -1,0 +1,2 @@
+"""Strict Pydantic boundary schemas."""
+

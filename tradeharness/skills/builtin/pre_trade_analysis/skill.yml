@@ -1,0 +1,8 @@
+skill_id: pre_trade_analysis
+allowed_tools:
+  - risk.calculate_position_size
+  - risk.check_policy_limits
+forbidden_tools:
+  - orders.stage_order
+  - journal.create_trade_note
+

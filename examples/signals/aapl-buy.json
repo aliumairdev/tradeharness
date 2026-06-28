@@ -1,0 +1,11 @@
+{
+  "source_id": "example-aapl",
+  "source_type": "json_file",
+  "symbol": "AAPL",
+  "timeframe": "1D",
+  "signal_type": "moving_average_cross",
+  "side": "buy",
+  "observed_at": "2026-06-28T09:30:00+00:00",
+  "price": "195.50"
+}
+

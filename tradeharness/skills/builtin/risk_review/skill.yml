@@ -1,0 +1,7 @@
+skill_id: risk_review
+allowed_tools:
+  - risk.check_policy_limits
+forbidden_tools:
+  - orders.stage_order
+  - journal.create_trade_note
+

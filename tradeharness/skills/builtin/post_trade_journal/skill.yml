@@ -1,0 +1,5 @@
+skill_id: post_trade_journal
+allowed_tools: []
+forbidden_tools:
+  - orders.stage_order
+

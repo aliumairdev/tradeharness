@@ -1,0 +1,20 @@
+storage:
+  database_path: data/tradeharness.sqlite3
+  audit_log_path: data/audit.jsonl
+
+risk:
+  allowed_symbols:
+    - AAPL
+    - SPY
+    - BTCUSD
+  max_notional_per_trade: 10000
+  max_orders_per_day: 5
+  manual_approval_required: true
+
+providers:
+  codex_enabled: false
+  claude_enabled: false
+
+execution:
+  live_trading_enabled: false
+
